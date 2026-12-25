@@ -205,4 +205,4 @@ data/prices.csv     daily adjusted closes 2010-2025 (yfinance, 0.3 MB)
 
 MIT. See [LICENSE](LICENSE).
 
-Part of my portfolio: https://ilyaeis.github.io/?go=monte-carlo
+My site: https://ilyaeis.github.io/
